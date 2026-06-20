@@ -1,0 +1,57 @@
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+}
+
+.container{
+    display: flex;
+    flex-direction: column; /* stack items top to bottom */
+    align-items: center;
+    gap: 20px;
+}
+
+#input-field{
+    padding: 30px;
+    border-radius: 6px;
+    background-color: darkolivegreen;
+}
+
+#add-btn{
+    background-color: hwb(22 2% 27%);
+}
+
+.complete-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.complete-btn:hover {
+    background-color: #45a049;
+}
+
+.remove-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: #d32f2f;
+}
+
+.task-text {
+    font-weight: 600;
+    font-size: 18px;
+}
